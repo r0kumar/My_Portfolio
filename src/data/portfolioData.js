@@ -56,7 +56,7 @@ export const portfolioData = {
     stats: [
       { value: "4+", label: "Completed Projects" },
       { value: "22K+", label: "Orders Analyzed" },
-      { value: "4", label: "Certifications" },
+      { value: "5", label: "Certifications" },
       { value: "2027", label: "Graduation Year" }
     ]
   },
@@ -206,6 +206,12 @@ export const portfolioData = {
     }
   ],
   certifications: [
+    {
+      title: "Data Analytics Job Simulation",
+      issuer: "Deloitte (Forage)",
+      date: "Nov 2026",
+      link: "https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6af6f75636af9db3ebca4d7a_1794806056227_completion_certificate.pdf"
+    },
     {
       title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
       issuer: "Oracle",
