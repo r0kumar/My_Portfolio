@@ -56,7 +56,7 @@ export const portfolioData = {
     stats: [
       { value: "4+", label: "Completed Projects" },
       { value: "22K+", label: "Orders Analyzed" },
-      { value: "5", label: "Certifications" },
+      { value: "6", label: "Certifications" },
       { value: "2027", label: "Graduation Year" }
     ]
   },
@@ -206,6 +206,12 @@ export const portfolioData = {
     }
   ],
   certifications: [
+    {
+      title: "SQL and Relational Databases 101",
+      issuer: "IBM Skills Network (Cognitive Class)",
+      date: "Nov 2026",
+      link: "https://courses.cognitiveclass.ai/certificates/05e8ac2481e34d04a1ab7ace201d73f3"
+    },
     {
       title: "Data Analytics Job Simulation",
       issuer: "Deloitte (Forage)",
